@@ -22,5 +22,17 @@ built using the attributed digital dataset.
 Digital HEX values are not guaranteed to match
 the physical colors of historical printed editions.
 
-Application source-code licensing is to be
-finalized before public publication.
+## License scope
+
+Original application code: MIT License (see LICENSE).
+
+Color datasets and related metadata from colorcombinations.org:
+Creative Commons Attribution 4.0 International.
+
+The digital data have been packaged for offline use.
+The original source and its license must remain attributed.
+
+The MIT license for the application does not replace
+the separate licenses of third-party data.
+
+The original printed book and its scans are not included.
